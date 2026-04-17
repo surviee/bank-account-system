@@ -1,0 +1,17 @@
+# Compiled Java class files
+*.class
+
+# Bank data (don't upload personal balance!)
+account.txt
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java build folders
+bin/
+out/
+target/
